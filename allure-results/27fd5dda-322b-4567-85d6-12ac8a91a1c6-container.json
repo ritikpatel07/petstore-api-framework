@@ -1,0 +1,1 @@
+{"uuid":"27fd5dda-322b-4567-85d6-12ac8a91a1c6","name":"PetStore API Validation Suite","children":["7f09691f-664e-40d8-b882-90a905380d1b"],"befores":[{"name":"setUpSuite","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1779523138004,"stop":1779523138727}],"afters":[],"start":1779523137967,"stop":1779523152758}

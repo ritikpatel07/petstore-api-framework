@@ -1,0 +1,29 @@
+[
+  {
+    "testCase": "Create pet with status available",
+    "id": 100001,
+    "name": "Bruno",
+    "status": "available",
+    "photoUrls": ["https://example.com/bruno.jpg"],
+    "category": { "id": 1, "name": "Dogs" },
+    "tags": [{ "id": 1, "name": "friendly" }]
+  },
+  {
+    "testCase": "Create pet with status pending",
+    "id": 100002,
+    "name": "Whiskers",
+    "status": "pending",
+    "photoUrls": ["https://example.com/whiskers.jpg"],
+    "category": { "id": 2, "name": "Cats" },
+    "tags": [{ "id": 2, "name": "indoor" }]
+  },
+  {
+    "testCase": "Create pet with status sold",
+    "id": 100003,
+    "name": "Goldie",
+    "status": "sold",
+    "photoUrls": ["https://example.com/goldie.jpg"],
+    "category": { "id": 3, "name": "Fish" },
+    "tags": [{ "id": 3, "name": "aquatic" }]
+  }
+]

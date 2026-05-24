@@ -1,0 +1,38 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+    TestNG Suite Configuration
+    Run with: mvn test
+    Run specific env: mvn test -Denv=staging
+    Run specific group: mvn test -Dgroups=smoke
+-->
+<suite name="PetStore API Validation Suite" parallel="methods" thread-count="3" verbose="1">
+
+    <parameter name="status" value="available"/>
+
+    <!-- Smoke: fastest subset for CI gate checks -->
+    <groups>
+        <define name="smoke">
+            <include name="available"/>
+            <include name="contract"/>
+        </define>
+        <define name="regression">
+            <include name="available"/>
+            <include name="pending"/>
+            <include name="sold"/>
+            <include name="negative"/>
+        </define>
+    </groups>
+
+    <test name="Pet Status Tests">
+        <classes>
+<!--            <class name="com.petstore.tests.FindPetsByStatusTest"/>-->
+            <class name="com.petstore.tests.CreatePetTest">
+                <methods>
+                    <include name="createdPetIsRetrievableById"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>
